@@ -2,6 +2,10 @@
 AI Court Evidence Analyzer/ai-legal-assistant/Chroma_vector/
 *.sqlite3
 
+AI Court Evidence Analyzer/ai-legal-assistant/env_template.txt
+*.txt
+
+
 # Python cache
 __pycache__/
 *.pyc
